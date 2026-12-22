@@ -322,11 +322,15 @@ export default function Page() {
           {PERSPECTIVES.map((name) => (
             <button
               key={name}
+              data-p={name}
               className={perspective === name ? "active" : ""}
               onClick={() => setPerspective(name)}
               type="button"
             >
-              {name}
+              {name}{" "}
+              {name === "전체"
+                ? feed.items.length
+                : feed.items.filter((i) => i.perspective === name).length}
             </button>
           ))}
         </nav>
