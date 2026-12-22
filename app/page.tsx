@@ -218,8 +218,6 @@ export default function Page() {
           <div>
             <h1>{feed.title}</h1>
             <p className="credit">
-              이 페이지는 <strong>Muse</strong>가 만들었습니다. 공개 출처를
-              오늘은 1시간, 내일은 15분 간격으로 모아 정리합니다.{" "}
               <a href="/about">Muse로 이 페이지 만든 방법 알아보기</a>
             </p>
           </div>
