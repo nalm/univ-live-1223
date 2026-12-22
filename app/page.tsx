@@ -41,12 +41,12 @@ const SOURCE_LABEL: Record<string, string> = {
 };
 
 const SOURCE_STYLE: Record<string, { color: string; bg: string }> = {
-  press: { color: "#1d4ed8", bg: "#e8eefc" },
+  news: { color: "#1d4ed8", bg: "#e8eefc" },
   x: { color: "#111111", bg: "#ececec" },
   youtube: { color: "#c81e1e", bg: "#fdecec" },
   community: { color: "#7c3aed", bg: "#f1eafd" },
-  university: { color: "#0f766e", bg: "#e0f2f0" },
-  social: { color: "#db2777", bg: "#fde7f1" },
+  campus: { color: "#0f766e", bg: "#e0f2f0" },
+  sns: { color: "#db2777", bg: "#fde7f1" },
 };
 
 const PERSPECTIVES = ["전체", "규탄", "반대", "공방", "중립"];
