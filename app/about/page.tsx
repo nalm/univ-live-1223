@@ -17,7 +17,7 @@ export default function AboutPage() {
       <header className="aboutHero">
         <div className="titleRow">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="museChar" src="/muse.webp" alt="뮤즈 캐릭터" />
+          <img className="museChar" src="/muse.png" alt="뮤즈 캐릭터" />
           <div>
             <h1>Muse로 이 페이지 만든 방법</h1>
             <p>

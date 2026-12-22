@@ -40,6 +40,15 @@ const SOURCE_LABEL: Record<string, string> = {
   sns: "인스타·스레드",
 };
 
+const SOURCE_STYLE: Record<string, { color: string; bg: string }> = {
+  press: { color: "#1d4ed8", bg: "#e8eefc" },
+  x: { color: "#111111", bg: "#ececec" },
+  youtube: { color: "#c81e1e", bg: "#fdecec" },
+  community: { color: "#7c3aed", bg: "#f1eafd" },
+  university: { color: "#0f766e", bg: "#e0f2f0" },
+  social: { color: "#db2777", bg: "#fde7f1" },
+};
+
 const PERSPECTIVES = ["전체", "규탄", "반대", "공방", "중립"];
 
 function fmtTime(iso: string) {
@@ -189,7 +198,7 @@ export default function Page() {
         </div>
         <div className="titleRow">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="museChar" src="/muse.webp" alt="뮤즈 캐릭터" />
+          <img className="museChar" src="/muse.png" alt="뮤즈 캐릭터" />
           <div>
             <h1>{feed.title}</h1>
             <p className="credit">
@@ -312,13 +321,19 @@ export default function Page() {
         ) : (
           <div className="items">
             {visible.map((item) => (
-              <article className="item" key={item.id}>
+              <article className={`item p-${item.perspective}`} key={item.id}>
                 <div className="meta">
-                  <span className="source">
+                  <span
+                    className="source"
+                    style={{
+                      color: SOURCE_STYLE[item.source_type]?.color,
+                      background: SOURCE_STYLE[item.source_type]?.bg,
+                    }}
+                  >
                     {SOURCE_LABEL[item.source_type]} · {item.source_name}
                   </span>
                   <time>{fmtTime(item.time)}</time>
-                  <span className="perspective">{item.perspective}</span>
+                  <span className={`perspective p-${item.perspective}`}>{item.perspective}</span>
                   {!item.verified ? <span className="unverified">미확인</span> : null}
                 </div>
                 <h3>
