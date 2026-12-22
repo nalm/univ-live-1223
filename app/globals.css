@@ -198,3 +198,16 @@ footer { color: #777; font-size: 13px; text-align: center; margin-top: 22px; }
   margin: 0;
 }
 .credit { color: #d4d4d4; font-size: 13px; margin: 2px 0 0; }
+.titleRow { display: flex; gap: 16px; align-items: center; margin-top: 10px; }
+.titleRow h1 { margin: 0 0 4px !important; }
+.museChar {
+  width: 84px; height: 84px; object-fit: contain; flex: 0 0 auto;
+  background: #fff; border-radius: 50%; padding: 6px;
+}
+.credit { color: #e5e5e5; font-size: 14px; margin: 0; }
+.credit strong { color: #fff; font-size: 16px; }
+.credit a { color: #fca5a5; font-weight: 700; text-decoration: underline; }
+@media (max-width: 560px) {
+  .museChar { width: 64px; height: 64px; }
+  .titleRow { gap: 12px; }
+}

@@ -171,8 +171,20 @@ export default function Page() {
             {fmtClock(feed.last_checked_at)} (한국 시간)
           </span>
         </div>
-        <h1>{feed.title}</h1>
-        <p className="credit">제작: Muse</p>
+        <div className="titleRow">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="museChar" src="/muse.webp" alt="뮤즈 캐릭터" />
+          <div>
+            <h1>{feed.title}</h1>
+            <p className="credit">
+              이 페이지는 <strong>Muse</strong>가 만들었습니다. 공개 출처를
+              약 10분 간격으로 모아 정리합니다.{" "}
+              <a href="https://muse.ai" target="_blank" rel="noreferrer">
+                Muse 알아보기
+              </a>
+            </p>
+          </div>
+        </div>
         {nextEvent ? (
           <p className="nextEvent">
             다음 일정: <strong>{fmtClock(nextEvent.time)}</strong>{" "}
@@ -316,7 +328,7 @@ export default function Page() {
         2026년 12월 23일 00:00~24:00 한국 시간, 약 10분 간격으로 새 소식을
         확인합니다. 이 페이지는 1분마다 새 데이터를 자동으로 불러옵니다.
         <br />
-        제작: Muse
+        제작: Muse — 공개 출처를 모아 정리하는 AI 에이전트
       </footer>
     </main>
   );
