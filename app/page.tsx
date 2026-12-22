@@ -108,6 +108,7 @@ export default function Page() {
   const [error, setError] = useState("");
   const [tab, setTab] = useState("all");
   const [perspective, setPerspective] = useState("전체");
+  const [shown, setShown] = useState(20);
   const [now, setNow] = useState(() => Date.now());
 
   useEffect(() => {
@@ -302,7 +303,7 @@ export default function Page() {
       <section aria-label="새 소식">
         <div className="feedHead">
           <h2>새 소식</h2>
-          <span>총 {feed.items.length}건 · 최신순</span>
+          <span>총 {feed.items.length}건 중 {Math.min(shown, visible.length)}건 표시 · 최신순</span>
         </div>
 
         <nav className="tabs" aria-label="출처별 보기">
@@ -310,7 +311,7 @@ export default function Page() {
             <button
               key={key}
               className={tab === key ? "active" : ""}
-              onClick={() => setTab(key)}
+              onClick={() => { setTab(key); setShown(20); }}
               type="button"
             >
               {SOURCE_LABEL[key]} {counts[key] ?? 0}
@@ -324,7 +325,7 @@ export default function Page() {
               key={name}
               data-p={name}
               className={perspective === name ? "active" : ""}
-              onClick={() => setPerspective(name)}
+              onClick={() => { setPerspective(name); setShown(20); }}
               type="button"
             >
               {name}{" "}
@@ -339,7 +340,7 @@ export default function Page() {
           <p className="empty">이 분류에 아직 올라온 소식이 없습니다.</p>
         ) : (
           <div className="items">
-            {visible.map((item) => (
+            {visible.slice(0, shown).map((item) => (
               <article className={`item p-${item.perspective}`} key={item.id}>
                 <div className="meta">
                   <span
@@ -365,6 +366,23 @@ export default function Page() {
             ))}
           </div>
         )}
+        {visible.length > shown ? (
+          <button
+            className="moreBtn"
+            type="button"
+            onClick={() => setShown((n) => n + 20)}
+          >
+            소식 더보기 ({visible.length - shown}건 더)
+          </button>
+        ) : shown > 20 ? (
+          <button
+            className="moreBtn"
+            type="button"
+            onClick={() => setShown(20)}
+          >
+            접기
+          </button>
+        ) : null}
       </section>
 
 

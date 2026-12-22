@@ -159,3 +159,11 @@ footer a { text-decoration: underline; text-underline-offset: 3px; }
   .schedule time { flex-basis: 86px; }
   .item h3 { font-size: 16.5px; }
 }
+
+.moreBtn {
+  display: block; width: 100%; margin: 18px 0 4px; padding: 13px;
+  appearance: none; cursor: pointer; font-size: 15px; font-weight: 700;
+  color: #16294d; background: #eef3fc; border: 1px solid #c9d6f2;
+  border-radius: 10px;
+}
+.moreBtn:hover { background: #e0eafb; }
