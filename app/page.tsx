@@ -118,19 +118,29 @@ export default function Page() {
         `https://raw.githubusercontent.com/nalm/univ-live-1223/main/data/feed.json?t=${stamp}`,
         `/data.json?t=${stamp}`,
       ];
+      let best: Feed | null = null;
       for (const url of urls) {
         try {
           const res = await fetch(url, { cache: "no-store" });
           if (!res.ok) continue;
           const data = (await res.json()) as Feed;
-          if (alive) {
-            setFeed(data);
-            setError("");
+          if (
+            !best ||
+            Date.parse(data.updated_at || "") >
+              Date.parse(best.updated_at || "")
+          ) {
+            best = data;
           }
-          return;
         } catch {
           // try next source
         }
+      }
+      if (best) {
+        if (alive) {
+          setFeed(best);
+          setError("");
+        }
+        return;
       }
       if (alive) setError("데이터를 불러오지 못했습니다. 잠시 뒤 자동으로 다시 시도합니다.");
     }
@@ -138,7 +148,7 @@ export default function Page() {
     const timer = setInterval(() => {
       load();
       setNow(Date.now());
-    }, 60000);
+    }, 30000);
     return () => {
       alive = false;
       clearInterval(timer);
