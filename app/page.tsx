@@ -82,16 +82,22 @@ function fmtClock(iso: string) {
 
 function nextUpdateLabel(nowMs: number, status: string) {
   if (status === "closed") return "종료 (하루 정리 완료)";
-  const evening = Date.parse("2026-12-22T22:00:00+09:00");
-  const dayStart = Date.parse("2026-12-23T00:00:00+09:00");
+  const hourlyStart = Date.parse("2026-12-22T19:00:00+09:00");
+  const midnight = Date.parse("2026-12-23T00:00:00+09:00");
+  const dayStart = Date.parse("2026-12-23T08:00:00+09:00");
   const dayEnd = Date.parse("2026-12-24T00:00:00+09:00");
   const finalAt = Date.parse("2026-12-24T00:10:00+09:00");
-  if (nowMs < evening) return `${fmtClock(new Date(evening).toISOString())} 예정`;
-  if (nowMs < dayStart) return `${fmtClock(new Date(dayStart).toISOString())} 예정`;
-  if (nowMs < dayEnd) {
-    const step = 10 * 60 * 1000;
+  if (nowMs < hourlyStart) return `${fmtClock(new Date(hourlyStart).toISOString())} 예정 (1시간 간격)`;
+  if (nowMs < midnight) {
+    const step = 60 * 60 * 1000;
     const next = Math.ceil((nowMs + 1) / step) * step;
-    return `${fmtClock(new Date(next).toISOString())} 예정 (약 10분 간격)`;
+    return `${fmtClock(new Date(next).toISOString())} 예정 (1시간 간격)`;
+  }
+  if (nowMs < dayStart) return `${fmtClock(new Date(dayStart).toISOString())} 예정 (15분 간격 시작)`;
+  if (nowMs < dayEnd) {
+    const step = 15 * 60 * 1000;
+    const next = Math.ceil((nowMs + 1) / step) * step;
+    return `${fmtClock(new Date(next).toISOString())} 예정 (15분 간격)`;
   }
   if (nowMs < finalAt) return `${fmtClock(new Date(finalAt).toISOString())} 하루 정리 예정`;
   return "종료 예정";
@@ -197,7 +203,7 @@ export default function Page() {
             <h1>{feed.title}</h1>
             <p className="credit">
               이 페이지는 <strong>Muse</strong>가 만들었습니다. 공개 출처를
-              약 10분 간격으로 모아 정리합니다.{" "}
+              오늘은 1시간, 내일은 15분 간격으로 모아 정리합니다.{" "}
               <a href="/about">Muse로 이 웹앱 만든 방법 알아보기</a>
             </p>
           </div>
@@ -345,8 +351,8 @@ export default function Page() {
 
 
       <footer>
-        2026년 12월 23일 00:00~24:00 한국 시간, 약 10분 간격으로 새 소식을
-        확인합니다. 이 페이지는 1분마다 새 데이터를 자동으로 불러옵니다.
+        2026년 12월 22일 자정까지 1시간 간격, 12월 23일 08:00부터
+        15분 간격으로 새 소식을 확인합니다. 이 페이지는 1분마다 새 데이터를 자동으로 불러옵니다.
         <br />
         제작: Muse — 공개 출처를 모아 정리하는 AI 에이전트 · <a href="/about">만든 방법</a>
       </footer>
