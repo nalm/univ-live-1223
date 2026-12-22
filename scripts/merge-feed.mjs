@@ -1,0 +1,47 @@
+#!/usr/bin/env node
+// Usage: node scripts/merge-feed.mjs <patch.json>
+// Patch shape: { checked_at, current_status?, status?, source_coverage?,
+//                schedule_notes?, final_summary?, items: [ ...new items ] }
+// Dedupes by id and url, sorts newest first, syncs data/feed.json and public/data.json.
+import { readFileSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const patchPath = process.argv[2];
+if (!patchPath) {
+  console.error("patch json path required");
+  process.exit(1);
+}
+const feed = JSON.parse(readFileSync(join(root, "data/feed.json"), "utf8"));
+const patch = JSON.parse(readFileSync(patchPath, "utf8"));
+
+const seenIds = new Set(feed.items.map((i) => i.id));
+const seenUrls = new Set(feed.items.map((i) => i.url));
+let added = 0;
+for (const item of patch.items ?? []) {
+  if (!item.id || !item.url || !item.title) continue;
+  if (seenIds.has(item.id) || seenUrls.has(item.url)) continue;
+  feed.items.push(item);
+  seenIds.add(item.id);
+  seenUrls.add(item.url);
+  added += 1;
+}
+feed.items.sort((a, b) => String(b.time).localeCompare(String(a.time)));
+
+const checkedAt = patch.checked_at ?? new Date().toISOString();
+feed.last_checked_at = checkedAt;
+if (added > 0 || patch.current_status || patch.final_summary) {
+  feed.updated_at = checkedAt;
+}
+if (patch.current_status) feed.current_status = patch.current_status;
+if (patch.status) feed.status = patch.status;
+if (patch.source_coverage) feed.source_coverage = patch.source_coverage;
+if (patch.schedule_notes) feed.schedule_notes = patch.schedule_notes;
+if (patch.schedule) feed.schedule = patch.schedule;
+if (patch.final_summary) feed.final_summary = patch.final_summary;
+
+const out = JSON.stringify(feed, null, 2) + "\n";
+writeFileSync(join(root, "data/feed.json"), out);
+writeFileSync(join(root, "public/data.json"), out);
+console.log(JSON.stringify({ added, total: feed.items.length, updated_at: feed.updated_at, last_checked_at: feed.last_checked_at }));

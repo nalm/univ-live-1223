@@ -1,0 +1,467 @@
+{
+  "title": "12·23 대학생 시국선언·행진 라이브",
+  "subtitle": "조희대 대법원장 탄핵소추 규탄 대학생 총궐기와 반대·공방까지, 공개 출처를 약 10분 간격으로 모아 정리합니다.",
+  "status": "preparing",
+  "updated_at": "2026-12-22T17:30:00+09:00",
+  "last_checked_at": "2026-12-22T17:30:00+09:00",
+  "current_status": "고려대(18일)·중앙대(21일)·부산대·연세대(22일 새벽) 학생총회에서 탄핵소추 규탄 결의안이 잇따라 가결됐고, 22일 오후에는 경희대·서울시립대·한국외대 연합 시국대회가 열렸습니다. 23일 신촌 총궐기에는 23개 대학 참여가 확정됐고 공동 시국선언문에는 29개 대학이 이름을 올렸으며, 오늘 저녁 서강대·서울대·이화여대·경희대 학생총회 결과가 변수입니다. 탄핵 찬성·파면 촉구 측의 시국선언과 총회 대표성·진행 방식을 둘러싼 공방도 함께 이어지고 있습니다.",
+  "schedule": [
+    {
+      "time": "2026-12-22T18:00:00+09:00",
+      "label": "서강대 학생총회",
+      "detail": "오늘 저녁 총회"
+    },
+    {
+      "time": "2026-12-22T18:30:00+09:00",
+      "label": "서울대 학생총회",
+      "detail": "오늘 저녁 총회"
+    },
+    {
+      "time": "2026-12-22T19:00:00+09:00",
+      "label": "이화여대·경희대 학생총회",
+      "detail": "오늘 저녁 총회"
+    },
+    {
+      "time": "2026-12-23T09:00:00+09:00",
+      "label": "29개 대학 공동 시국선언문",
+      "detail": "오전 중 발표 예정(보도 기준)"
+    },
+    {
+      "time": "2026-12-23T13:30:00+09:00",
+      "label": "청량리역 광장 출발 행진",
+      "detail": "경희대·서울시립대·한국외대, 신촌까지"
+    },
+    {
+      "time": "2026-12-23T17:00:00+09:00",
+      "label": "신촌 차 없는 거리 집결",
+      "detail": "총궐기 집결"
+    },
+    {
+      "time": "2026-12-23T19:00:00+09:00",
+      "label": "개회·출정식",
+      "detail": "신촌"
+    },
+    {
+      "time": "2026-12-23T20:00:00+09:00",
+      "label": "서강대교 건너 국회 행진",
+      "detail": "여의도 방향"
+    },
+    {
+      "time": "2026-12-23T21:30:00+09:00",
+      "label": "여의도 본집회",
+      "detail": "국회 앞"
+    },
+    {
+      "time": "2026-12-23T23:00:00+09:00",
+      "label": "마무리 예정",
+      "detail": "주최 측 계획"
+    }
+  ],
+  "schedule_notes": [
+    "12/23 오전 공동 시국선언문 공표: 동아일보·머니투데이 등 복수 보도 확인. 정확한 공표 시각은 미확인.",
+    "12/23 13:30 청량리역 광장 출발(경희대·서울시립대·한국외대, 약 11.4km, 17:30 신촌 연세로 스타광장 도착 예정): 파이낸셜뉴스·이데일리 보도 확인.",
+    "12/23 17:00 신촌 차 없는 거리 집결·자유발언, 19:00 개회·출정식, 20:00 서강대교 건너 국회 행진, 21:30 여의도 본집회, 23:00 마무리: 복수 보도 일치.",
+    "주최 측 예상 인원 약 5,000명은 주최 측 추산이며 경찰 추산은 수집 시점 미확인. 경찰 교통 통제는 14:00~21:00 신촌교차로~연세대 삼거리(머니투데이).",
+    "참여 대학 수는 시점에 따라 다름: 21일 16:00 기준 참여 예정 31곳(이데일리), 22일 13:00 기준 집회 참여 확정 23곳·선언문 연명 29곳(머니투데이·동아일보). 최신 기준은 23/29.",
+    "12/22 저녁 총회: 서강대 18:00 청년광장, 서울대 18:30 아크로폴리스 광장(정족수 1,631명), 이화여대 19:00 대강당, 경희대 19:00 노천극장. 단국대 공동 총회는 16:00 소집·22:00까지 인원 집계 예정이라 결과 미확인.",
+    "12/23에도 학생총회 이어짐: 서울시립대 10:00, 한양대 13:00, 전남대 13:00 등. 성균관대·건국대·서울과학기술대·포스텍 등도 예정 보도."
+  ],
+  "source_coverage": [
+    {
+      "source": "언론",
+      "status": "확인",
+      "note": "머니투데이·동아일보·연합뉴스·파이낸셜뉴스·뉴시스·헤럴드경제·이데일리·오마이뉴스·SBS·한국일보·중앙일보 등 공개 기사 확인."
+    },
+    {
+      "source": "X",
+      "status": "확인",
+      "note": "muse-xkit 공개 채널 검색(인덱스 기반, 실시간 아님). 채널: ddg/startpage 등. 최신 게시물 누락 가능."
+    },
+    {
+      "source": "유튜브",
+      "status": "확인",
+      "note": "KBS·연합뉴스TV·KNN 영상과 쇼츠 확인. 23일 라이브 예정 채널은 수집 시점 확인 불가."
+    },
+    {
+      "source": "인터넷 커뮤니티",
+      "status": "확인",
+      "note": "클리앙·딴지일보 공개 글 검색 확인. 디시인사이드·더쿠·MLB파크·인스티즈·루리웹·네이트판·일간베스트는 이번 수집에서 개별 글 링크를 확정하지 못해 미포함(약관상 자동 수집 금지 사이트는 크롤링하지 않음)."
+    },
+    {
+      "source": "대학 커뮤니티(에브리타임 등)",
+      "status": "확인 불가",
+      "note": "로그인 벽으로 공개 확인 불가. 우회 수집하지 않음. 에브리타임 여론은 언론 인터뷰 인용 수준으로만 간접 확인."
+    },
+    {
+      "source": "인스타그램·스레드",
+      "status": "확인",
+      "note": "공개 게시물 검색으로 일부 확인. 총학생회 공식 계정 게시물은 이번 수집에서 확정하지 못함."
+    }
+  ],
+  "items": [
+    {
+      "id": "news-yna-1222-dankook",
+      "time": "2026-12-22T16:45:00+09:00",
+      "source_type": "news",
+      "source_name": "연합뉴스",
+      "title": "단국대 죽전·천안, '조희대 탄핵 규탄' 공동 학생총회 소집",
+      "summary": "단국대 죽전·천안캠퍼스가 22일 16:00 죽전캠퍼스에서 공동 학생총회를 소집, 통합 정족수 2,542명을 22:00까지 집계할 예정이라고 보도. 수집 시점(17:30) 결과는 미확인.",
+      "url": "https://www.yna.co.kr/view/AKR20261222148400061?section=politics/all",
+      "perspective": "규탄",
+      "verified": true
+    },
+    {
+      "id": "news-fn-1222-3univ",
+      "time": "2026-12-22T16:06:00+09:00",
+      "source_type": "news",
+      "source_name": "파이낸셜뉴스",
+      "title": "경희대·시립대·외대 학생들 한목소리…\"사법부 독립 훼손 안 돼\"",
+      "summary": "3개 대학 연합 시국대회에 학생 70여 명이 참석해 14개 언어로 시국선언문을 낭독했다고 보도. 3개 대학 총의 조사에서는 응답 5,306명 중 95.0%가 탄핵소추안 가결에 반대.",
+      "url": "https://www.fnnews.com/news/202612221606424147",
+      "perspective": "규탄",
+      "verified": true
+    },
+    {
+      "id": "news-mt-1222",
+      "time": "2026-12-22T14:22:00+09:00",
+      "source_type": "news",
+      "source_name": "머니투데이",
+      "title": "전국 대학생 23일 '탄핵 규탄' 총궐기…경찰 \"연세로 일대 교통 통제\"",
+      "summary": "23일 신촌 총궐기에 23개교 참여 확정, 공동 시국선언문에는 29개교가 이름을 올렸다고 보도. 경찰은 23일 14:00~21:00 신촌교차로~연세대 삼거리 교통 통제를 예고.",
+      "url": "https://www.mt.co.kr/society/2026/12/22/2026122214220520899",
+      "perspective": "규탄",
+      "verified": true
+    },
+    {
+      "id": "news-newsis-1222-pic",
+      "time": "2026-12-22T14:01:56+09:00",
+      "source_type": "news",
+      "source_name": "뉴시스",
+      "title": "대학가에 번지는 조희대 대법원장 탄핵 규탄 목소리[뉴시스Pic]",
+      "summary": "고려대·중앙대·연세대·부산대 4개 대학(5개 캠퍼스)에서 규탄 결의안이 가결됐고 표결 참여 11,859명 중 96.3%가 찬성했다고 종합. 김민석 민주당 대표의 만남 제안도 함께 전함.",
+      "url": "https://mobile.newsis.com/view/NISX20261222_0003919369",
+      "perspective": "중립",
+      "verified": true
+    },
+    {
+      "id": "x-ds1txy-1222",
+      "time": "2026-12-22T10:48:00+09:00",
+      "source_type": "x",
+      "source_name": "X",
+      "title": "총학생회 공동행동, 23일 신촌 '대법원장 탄핵 반대' 총궐기",
+      "summary": "공동행동이 20일 고려대 회의에서 23일 신촌 총궐기와 국회 행진을 결정했다는 소식을 전하는 게시물.",
+      "url": "https://x.com/DS1TXY/status/2135190628799832164",
+      "perspective": "규탄",
+      "verified": true
+    },
+    {
+      "id": "news-herald-1222",
+      "time": "2026-12-22T10:45:00+09:00",
+      "source_type": "news",
+      "source_name": "헤럴드경제",
+      "title": "대통령 모교도 '조희대 탄핵 반대' 외쳤다…고대에 자극 받은 연대는 밤샘 학생총회",
+      "summary": "중앙대 서울캠퍼스 89.9%(2,521/2,803), 다빈치캠퍼스 97.3%(531/546), 연세대 97.6%로 규탄 결의안이 잇따라 가결됐다고 보도. 찬반 발언 내용도 함께 소개.",
+      "url": "https://biz.heraldcorp.com/article/10976918?sec=007",
+      "perspective": "공방",
+      "verified": true
+    },
+    {
+      "id": "news-yna-1222-ppp",
+      "time": "2026-12-22T10:41:00+09:00",
+      "source_type": "news",
+      "source_name": "연합뉴스",
+      "title": "국힘, 대학가 '曺탄핵 규탄' 확산에 \"與, 민심 감각 마비돼\"",
+      "summary": "국민의힘이 대학가 규탄 결의를 고리로 여권과 헌재를 압박하고 있다고 보도. 정치권 공방 성격의 기사.",
+      "url": "https://www.yna.co.kr/view/AKR20261222071700001",
+      "perspective": "공방",
+      "verified": true
+    },
+    {
+      "id": "news-fn-1222-rally",
+      "time": "2026-12-22T10:00:00+09:00",
+      "source_type": "news",
+      "source_name": "파이낸셜뉴스",
+      "title": "'조희대 탄핵 규탄' 대학생 5000명 국회로…23일 신촌서 총궐기",
+      "summary": "주최 측은 23일 약 5,000명 참가를 예상(주최 측 추산). 경희대·서울시립대·한국외대는 13:30 청량리역 광장에서 신촌까지 약 11.4km를 행진해 합류할 계획이라고 보도.",
+      "url": "https://www.fnnews.com/news/202612221000210169",
+      "perspective": "규탄",
+      "verified": true
+    },
+    {
+      "id": "news-fn-1222-yonsei",
+      "time": "2026-12-22T06:22:00+09:00",
+      "source_type": "news",
+      "source_name": "파이낸셜뉴스",
+      "title": "고려대·중앙대 이어 연세대도 '조희대 탄핵' 규탄 결의안 가결…찬성률 97.6%(종합)",
+      "summary": "연세대 학생총회가 밤샘 토론 끝에 22일 06:17 재석 2,780명 중 찬성 2,714명(97.6%)으로 규탄 결의안을 가결. 반대 13명, 기권 53명.",
+      "url": "https://www.fnnews.com/news/202612220622043518",
+      "perspective": "규탄",
+      "verified": true
+    },
+    {
+      "id": "news-donga-1222",
+      "time": "2026-12-22",
+      "source_type": "news",
+      "source_name": "동아일보(네이버뉴스)",
+      "title": "들불처럼 번지는 曺탄핵 규탄…내일 23개대 총궐기-29개대 공동 시국선언",
+      "summary": "공동행동이 22일 13:00 기준 참여 23개교·선언문 29개교 명단을 발표. 선언문에는 '정치 보복' 비판, 학생사회 도구화 규탄, 헌재의 공정·신속 심리 촉구가 담길 예정이라고 보도.",
+      "url": "https://n.news.naver.com/article/020/0003771608",
+      "perspective": "규탄",
+      "verified": true
+    },
+    {
+      "id": "news-yna-1222-3univ",
+      "time": "2026-12-22",
+      "source_type": "news",
+      "source_name": "연합뉴스",
+      "title": "외대·경희대·시립대 탄핵소추규탄 시국선언…\"법관 양심 존중하라\"",
+      "summary": "경희대·서울시립대·한국외대 총학생회가 22일 15:00 경희대 청운관 앞에서 연합 시국대회를 개최. 같은 날 단국대 16:00, 서강대 18:00, 서울대 18:30, 이화여대·경희대 19:00 학생총회 일정도 정리.",
+      "url": "https://www.yna.co.kr/view/AKR20261222142600004?section=society/all",
+      "perspective": "규탄",
+      "verified": true
+    },
+    {
+      "id": "news-edaily-1222-uos",
+      "time": "2026-12-22",
+      "source_type": "news",
+      "source_name": "이데일리",
+      "title": "서울시립대, 내일 학생총회…'조희대 탄핵 규탄' 여부 논의",
+      "summary": "서울시립대가 23일 10:00 대강당에서 임시 전체학생총회를 열어 규탄 결의와 후속 행동 위임 안건을 논의. 3개 대학은 23일 13:30 청량리역 광장 출발, 17:30 신촌 연세로 스타광장 도착 예정.",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=04424726645681144",
+      "perspective": "규탄",
+      "verified": true
+    },
+    {
+      "id": "news-hankook-1222",
+      "time": "2026-12-22",
+      "source_type": "news",
+      "source_name": "한국일보(네이버뉴스)",
+      "title": "\"학생총회요? 안 갔습니다\"... '탄핵 시국' 달아오른 대학가, 또 다른 목소리들",
+      "summary": "탄핵에 찬성해 총회에 불참하거나 정족수 미달을 바라는 학생들의 목소리를 인터뷰로 소개. 총회의 대표성과 숙의 여부를 둘러싼 이견도 함께 전함.",
+      "url": "https://n.news.naver.com/article/469/0000972846",
+      "perspective": "반대",
+      "verified": true
+    },
+    {
+      "id": "news-joongang-1222-kim",
+      "time": "2026-12-22",
+      "source_type": "news",
+      "source_name": "중앙일보",
+      "title": "김민석 \"학생들과 어떤 주제든 대화\"…탄핵철회 요구엔 선긋기",
+      "summary": "김민석 민주당 대표가 공동행동에 학생들이 원하는 방식으로 만나자고 제안했고 공동행동은 '논의해 보겠다'고 답했다고 보도. 탄핵소추 철회 요구에는 선을 그음.",
+      "url": "https://www.joongang.co.kr/article/25489775",
+      "perspective": "공방",
+      "verified": true
+    },
+    {
+      "id": "news-088-1222-yonsei-disrupt",
+      "time": "2026-12-22",
+      "source_type": "news",
+      "source_name": "매일신문(네이버뉴스)",
+      "title": "김경율 회계사, 연세대 학생총회 '회의방해투쟁' 의혹에 \"대진연은 아니겠지\"",
+      "summary": "연세대 총회에서 의도적 진행·표결 방해가 있었다는 참석자 주장이 온라인에서 확산 중이라고 보도. 대진연 등 특정 단체의 조직적 관여 여부는 확인되지 않음(미확인).",
+      "url": "https://n.news.naver.com/article/088/0001047206",
+      "perspective": "공방",
+      "verified": false
+    },
+    {
+      "id": "news-alphamatrix-1222",
+      "time": "2026-12-22",
+      "source_type": "news",
+      "source_name": "thealphamatrix",
+      "title": "대진연 대학생 시국선언, 6개 대학 이름과 학생증 2,151명",
+      "summary": "탄핵 찬성 시국선언(전국 대학생 모임·대진연 관련 보도)과 학생총회의 절차 차이를 정리한 분석 글. 같은 인물이 여러 학교 행사에 나왔다는 의혹은 보도에서도 확인되지 않았다고 명시(미확인).",
+      "url": "https://thealphamatrix.io/posts/2026-12-22-daejinyeon-campus-declaration/",
+      "perspective": "공방",
+      "verified": false
+    },
+    {
+      "id": "yt-kbs-1222",
+      "time": "2026-12-22",
+      "source_type": "youtube",
+      "source_name": "YouTube · KBS뉴스",
+      "title": "[🔴이슈] 중앙대·부산대 이어 연세대도 \"탄핵소추 규탄\" 결의 / 대학총학 공동행동 23일 국회 집결",
+      "summary": "중앙대·부산대·연세대 총회 결과와 23일 신촌 집회·국회 행진 예고를 전하는 KBS 영상.",
+      "url": "https://www.youtube.com/watch?v=Cz9MKveNYaE",
+      "perspective": "중립",
+      "verified": true
+    },
+    {
+      "id": "yt-ytntv-1222-pnu",
+      "time": "2026-12-22",
+      "source_type": "youtube",
+      "source_name": "YouTube · 연합뉴스TV",
+      "title": "부산대, 98.8% 찬성으로 '조희대 탄핵 규탄' 결의…'지역 대학' 최초｜학생총회 찬반토론 풀버전 [현장쏙]",
+      "summary": "부산대 학생총회 찬반토론과 표결(3,529명 중 98.9% 찬성으로 소개) 현장 영상. 찬성률 표기는 제목 98.8%와 설명 98.9%로 엇갈려 원문 확인 필요.",
+      "url": "https://www.youtube.com/watch?v=XKTvymDlrwk",
+      "perspective": "공방",
+      "verified": false
+    },
+    {
+      "id": "yt-shorts-jnu",
+      "time": "2026-12-22",
+      "source_type": "youtube",
+      "source_name": "YouTube Shorts",
+      "title": "전국 대학가 중 가장 뜨거운 전남대 학생총회, 왜 여기만 볼까?",
+      "summary": "전남대 총학생회장의 탄핵 찬성 성명을 둘러싼 논란과 23일 13:00 전남대 학생총회(찬반 토론 후 표결) 일정을 정리한 쇼츠. 성명 경위 등 세부 주장은 미확인.",
+      "url": "https://www.youtube.com/shorts/kAxbfaU6yqM",
+      "perspective": "공방",
+      "verified": false
+    },
+    {
+      "id": "sns-ig-joongang-yonsei",
+      "time": "2026-12-22",
+      "source_type": "sns",
+      "source_name": "Instagram · 중앙일보",
+      "title": "밤 꼬박 새운 연세대 '조희대 탄핵소추 규탄'",
+      "summary": "연세대 밤샘 학생총회 표결 결과와 '부결' 팻말을 든 반대 학생 모습까지 담은 릴스.",
+      "url": "https://www.instagram.com/reel/DhO142UlfyN/",
+      "perspective": "공방",
+      "verified": true
+    },
+    {
+      "id": "sns-ig-insight",
+      "time": "2026-12-22",
+      "source_type": "sns",
+      "source_name": "Instagram · 인사이트",
+      "title": "고대 이어 중대·부산대·연대 학생총회서 曺탄핵소추 규탄결의 채택",
+      "summary": "대학별 총회 결과와 23일 신촌 총궐기 예고를 카드뉴스로 정리한 게시물.",
+      "url": "https://www.instagram.com/p/DhOt9nmk9nI/",
+      "perspective": "규탄",
+      "verified": true
+    },
+    {
+      "id": "sns-ig-vote-table",
+      "time": "2026-12-22",
+      "source_type": "sns",
+      "source_name": "Instagram",
+      "title": "학생총회 표결 결과 인포그래픽 (12월 18~22일)",
+      "summary": "고려대·중앙대·부산대·연세대 표결 결과를 표로 정리한 게시물. 합계 수치는 보도 집계(다빈치캠퍼스 포함 여부 등)와 달라 원문 대조 필요(미확인).",
+      "url": "https://www.instagram.com/p/DhPIjaTqP0M/",
+      "perspective": "규탄",
+      "verified": false
+    },
+    {
+      "id": "news-edaily-1221-citizen",
+      "time": "2026-12-21",
+      "source_type": "news",
+      "source_name": "이데일리",
+      "title": "23일 '曺 탄핵 규탄' 대학생 행진…\"일반 시민도 참여 가능\"",
+      "summary": "공동행동이 일반 시민의 행진 참여를 제한하지 않되 주최 측 구호·진행 방식·안전수칙을 따라 달라고 밝혔다고 보도. 21일 16:00 기준 참여 예정 대학은 31곳으로 당시 집계됨.",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=03122566645680816",
+      "perspective": "규탄",
+      "verified": true
+    },
+    {
+      "id": "yt-knn-1221-pnu",
+      "time": "2026-12-21",
+      "source_type": "youtube",
+      "source_name": "YouTube · KNN",
+      "title": "[현장] 조희대 탄핵소추 부산대 학생총회 / KNN",
+      "summary": "정족수를 채우기 전 부산대 학생총회 현장과 탄핵 찬성 학생 인터뷰를 담은 영상. (맥락용)",
+      "url": "https://www.youtube.com/watch?v=NnWXH91T8BE",
+      "perspective": "공방",
+      "verified": true
+    },
+    {
+      "id": "x-newsis-1220",
+      "time": "2026-12-20T22:49:00+09:00",
+      "source_type": "x",
+      "source_name": "X · 뉴시스",
+      "title": "총궐기 집회는 23일 오후 5시 신촌에서 시작",
+      "summary": "23일 신촌 총궐기 후 서강대교를 건너 국회로 향할 계획이며 공동행동이 약 5,000명 참석을 예상한다는 기사 공유. (주최 측 추산)",
+      "url": "https://x.com/newsis/status/2134647384143806965",
+      "perspective": "규탄",
+      "verified": true
+    },
+    {
+      "id": "news-ohmy-1220",
+      "time": "2026-12-20T14:02:00+09:00",
+      "source_type": "news",
+      "source_name": "오마이뉴스",
+      "title": "\"조희대 즉각 파면하라\" 전국 대학생 집중 기자회견 개최",
+      "summary": "19일 헌법재판소 앞에서 '내란청산과 사법개혁을 요구하는 전국 대학생 모임'과 한국대학생진보연합이 파면 촉구 기자회견을 열어 50명 이상이 참가했다고 보도. (맥락용)",
+      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295806",
+      "perspective": "반대",
+      "verified": true
+    },
+    {
+      "id": "sns-threads-newsdll",
+      "time": "2026-12-20",
+      "source_type": "sns",
+      "source_name": "Threads · 뉴스들",
+      "title": "고려대에 이어 중앙대·연세대·서울대 학생총회 예고",
+      "summary": "대학별 학생총회 일정을 전하는 게시물. (맥락용)",
+      "url": "https://www.threads.com/@news.dll/post/DhJ8mxrEqTE",
+      "perspective": "규탄",
+      "verified": true
+    },
+    {
+      "id": "news-sbs-1219",
+      "time": "2026-12-19",
+      "source_type": "news",
+      "source_name": "SBS",
+      "title": "도심은 탄핵 찬반 집회…대학가는 총회 확산",
+      "summary": "19일 국회 앞 탄핵 반대 집회(약 1,500명)와 헌재 인근 파면 촉구 집회(경찰 비공식 추산 약 1,000명)가 동시에 열렸다고 보도. (맥락용, 인원은 추산)",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900906",
+      "perspective": "공방",
+      "verified": true
+    },
+    {
+      "id": "comm-clien-kim",
+      "time": "2026-12-18T21:42:06+09:00",
+      "source_type": "community",
+      "source_name": "클리앙 모두의공원",
+      "title": "김어준 \"고대생 전체 98% 아냐\"…학생총회 의장 \"그럼 국회는 대표성 있나\"",
+      "summary": "고려대 총회 대표성을 둘러싼 김어준 대표 발언과 총회 측 반박 기사를 공유한 글. (맥락용)",
+      "url": "https://m.clien.net/service/board/park/19310683",
+      "perspective": "공방",
+      "verified": true
+    },
+    {
+      "id": "comm-clien-ku",
+      "time": "2026-12-18T08:14:46+09:00",
+      "source_type": "community",
+      "source_name": "클리앙 모두의공원",
+      "title": "새벽 고려대 학생총회 이정도일줄몰랐네요.",
+      "summary": "고려대 총회 찬성률에 놀랍다는 반응과 참석자 기준 수치라는 지적이 댓글에서 맞서는 글. (맥락용)",
+      "url": "https://www.clien.net/service/board/park/19310202",
+      "perspective": "공방",
+      "verified": true
+    },
+    {
+      "id": "comm-ddanzi-ku",
+      "time": "2026-12-18",
+      "source_type": "community",
+      "source_name": "딴지일보 자유게시판",
+      "title": "새벽 3시.....민족고대 그들의 선택",
+      "summary": "고려대 총회 결과의 대표성과 토론 초점, 거수 표결 방식을 비판적으로 짚는 글. 98.4%는 참석자 기준이라는 점을 강조. (맥락용)",
+      "url": "https://www.ddanzi.com/index.php?mid=free&page=9&document_srl=902027418",
+      "perspective": "반대",
+      "verified": true
+    },
+    {
+      "id": "x-ohmy-1215",
+      "time": "2026-12-15T14:09:00+09:00",
+      "source_type": "x",
+      "source_name": "X · 오마이뉴스",
+      "title": "\"총학생회 시국선언, 우리 목소리 아니다...조희대를 파면하라\"",
+      "summary": "대전지역 대학생들이 충남대 앞에서 총학생회 시국선언이 학생 의사를 반영하지 않았다며 파면을 촉구한 기자회견 기사 공유. (맥락용)",
+      "url": "https://x.com/OhmyNews_Korea/status/2132704688269345263",
+      "perspective": "반대",
+      "verified": true
+    },
+    {
+      "id": "x-univjinbo-1214",
+      "time": "2026-12-14T21:17:00+09:00",
+      "source_type": "x",
+      "source_name": "X · 한국대학생진보연합",
+      "title": "조희대 탄핵 환영 및 파면 촉구 고려대학교 시국선언 공지",
+      "summary": "15일 고려대 중앙광장에서 탄핵 환영·파면 촉구 시국선언을 열겠다는 공지. (맥락용)",
+      "url": "https://x.com/univ_jinbo/status/2132449882875281568",
+      "perspective": "반대",
+      "verified": true
+    }
+  ],
+  "final_summary": null
+}
