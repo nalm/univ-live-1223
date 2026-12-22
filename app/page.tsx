@@ -161,7 +161,7 @@ export default function Page() {
 
   return (
     <main className="wrap">
-      <header className="hero">
+      <header className="hero compact">
         <div className="heroTop">
           <span className={feed.status === "closed" ? "live closed" : "live"}>
             {statusLabel}
@@ -172,18 +172,13 @@ export default function Page() {
           </span>
         </div>
         <h1>{feed.title}</h1>
-        <p className="subtitle">{feed.subtitle}</p>
-        <section className="statusBox" aria-label="현재 상황">
-          <h2>현재 상황</h2>
-          <p>{feed.current_status}</p>
-          {nextEvent ? (
-            <p className="nextEvent">
-              다음 일정: <strong>{fmtClock(nextEvent.time)}</strong>{" "}
-              {nextEvent.label}
-              {nextEvent.detail ? ` — ${nextEvent.detail}` : ""}
-            </p>
-          ) : null}
-        </section>
+        {nextEvent ? (
+          <p className="nextEvent">
+            다음 일정: <strong>{fmtClock(nextEvent.time)}</strong>{" "}
+            {nextEvent.label}
+            {nextEvent.detail ? ` — ${nextEvent.detail}` : ""}
+          </p>
+        ) : null}
       </header>
 
       {feed.final_summary ? (
@@ -194,33 +189,6 @@ export default function Page() {
           ))}
         </section>
       ) : null}
-
-      <section className="schedule" aria-label="집회 일정">
-        <h2>일정</h2>
-        <ol>
-          {feed.schedule.map((event) => {
-            const passed = new Date(event.time).getTime() <= now;
-            const isNext = nextEvent?.time === event.time && nextEvent?.label === event.label;
-            return (
-              <li key={`${event.time}-${event.label}`} className={passed ? "passed" : isNext ? "next" : ""}>
-                <time>{fmtClock(event.time)}</time>
-                <div>
-                  <strong>{event.label}</strong>
-                  {event.detail ? <span>{event.detail}</span> : null}
-                </div>
-                {isNext ? <em>다음</em> : passed ? <em>지남</em> : null}
-              </li>
-            );
-          })}
-        </ol>
-        {feed.schedule_notes?.length ? (
-          <ul className="notes">
-            {feed.schedule_notes.map((note) => (
-              <li key={note}>{note}</li>
-            ))}
-          </ul>
-        ) : null}
-      </section>
 
       <section aria-label="새 소식">
         <div className="feedHead">
@@ -287,10 +255,47 @@ export default function Page() {
         )}
       </section>
 
+
+      <details className="panel">
+        <summary>현재 상황 펼쳐보기</summary>
+        <p className="panelBody">{feed.current_status}</p>
+      </details>
+
+      <details className="panel">
+        <summary>일정 펼쳐보기</summary>
+      <section className="schedule plain" aria-label="집회 일정">
+                <ol>
+          {feed.schedule.map((event) => {
+            const passed = new Date(event.time).getTime() <= now;
+            const isNext = nextEvent?.time === event.time && nextEvent?.label === event.label;
+            return (
+              <li key={`${event.time}-${event.label}`} className={passed ? "passed" : isNext ? "next" : ""}>
+                <time>{fmtClock(event.time)}</time>
+                <div>
+                  <strong>{event.label}</strong>
+                  {event.detail ? <span>{event.detail}</span> : null}
+                </div>
+                {isNext ? <em>다음</em> : passed ? <em>지남</em> : null}
+              </li>
+            );
+          })}
+        </ol>
+        {feed.schedule_notes?.length ? (
+          <ul className="notes">
+            {feed.schedule_notes.map((note) => (
+              <li key={note}>{note}</li>
+            ))}
+          </ul>
+        ) : null}
+      </section>
+
+      </details>
+
+      <details className="panel">
+        <summary>보도·수집 현황 펼쳐보기</summary>
       {feed.source_coverage?.length ? (
-        <section className="coverage" aria-label="수집 범위">
-          <h2>수집 범위와 한계</h2>
-          <ul>
+        <section className="coverage plain" aria-label="수집 범위">
+                    <ul>
             {feed.source_coverage.map((row) => (
               <li key={row.source}>
                 <strong>{row.source}</strong> — {row.status}. {row.note}
@@ -304,6 +309,7 @@ export default function Page() {
           </p>
         </section>
       ) : null}
+      </details>
 
       <footer>
         2026년 12월 23일 00:00~24:00 한국 시간, 약 10분 간격으로 새 소식을
