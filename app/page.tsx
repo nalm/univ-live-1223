@@ -40,15 +40,6 @@ const SOURCE_LABEL: Record<string, string> = {
   sns: "인스타·스레드",
 };
 
-const SOURCE_COLOR: Record<string, string> = {
-  news: "#2563eb",
-  x: "#111827",
-  youtube: "#dc2626",
-  community: "#7c3aed",
-  campus: "#059669",
-  sns: "#db2777",
-};
-
 const PERSPECTIVES = ["전체", "규탄", "반대", "공방", "중립"];
 
 function fmtTime(iso: string) {
@@ -204,7 +195,7 @@ export default function Page() {
             <p className="credit">
               이 페이지는 <strong>Muse</strong>가 만들었습니다. 공개 출처를
               오늘은 1시간, 내일은 15분 간격으로 모아 정리합니다.{" "}
-              <a href="/about">Muse로 이 웹앱 만든 방법 알아보기</a>
+              <a href="/about">Muse로 이 페이지 만든 방법 알아보기</a>
             </p>
           </div>
         </div>
@@ -298,9 +289,6 @@ export default function Page() {
               onClick={() => setTab(key)}
               type="button"
             >
-              {key !== "all" ? (
-                <i style={{ background: SOURCE_COLOR[key] }} />
-              ) : null}
               {SOURCE_LABEL[key]} {counts[key] ?? 0}
             </button>
           ))}
@@ -326,11 +314,7 @@ export default function Page() {
             {visible.map((item) => (
               <article className="item" key={item.id}>
                 <div className="meta">
-                  <span
-                    className="source"
-                    style={{ color: SOURCE_COLOR[item.source_type] }}
-                  >
-                    <i style={{ background: SOURCE_COLOR[item.source_type] }} />
+                  <span className="source">
                     {SOURCE_LABEL[item.source_type]} · {item.source_name}
                   </span>
                   <time>{fmtTime(item.time)}</time>
@@ -354,7 +338,7 @@ export default function Page() {
         2026년 12월 22일 자정까지 1시간 간격, 12월 23일 08:00부터
         15분 간격으로 새 소식을 확인합니다. 이 페이지는 1분마다 새 데이터를 자동으로 불러옵니다.
         <br />
-        제작: Muse — 공개 출처를 모아 정리하는 AI 에이전트 · <a href="/about">만든 방법</a>
+        제작: Muse — 공개된 소식을 모아 정리하는 AI 도우미 · <a href="/about">만든 방법</a>
       </footer>
     </main>
   );
