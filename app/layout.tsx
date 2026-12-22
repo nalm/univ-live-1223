@@ -4,7 +4,8 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "12·23 대학생 시국선언·행진 라이브",
   description:
-    "조희대 대법원장 탄핵소추 규탄 대학생 총궐기와 반대·공방까지, 공개 출처를 약 10분 간격으로 모아 정리합니다.",
+    "조희대 대법원장 탄핵소추 규탄 대학생 총궐기와 반대·공방까지, 공개 출처를 약 10분 간격으로 모아 정리합니다. 제작: Muse",
+  authors: [{ name: "Muse" }],
   openGraph: {
     title: "12·23 대학생 시국선언·행진 라이브",
     description:

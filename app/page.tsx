@@ -172,6 +172,7 @@ export default function Page() {
           </span>
         </div>
         <h1>{feed.title}</h1>
+        <p className="credit">제작: Muse</p>
         {nextEvent ? (
           <p className="nextEvent">
             다음 일정: <strong>{fmtClock(nextEvent.time)}</strong>{" "}
@@ -314,6 +315,8 @@ export default function Page() {
       <footer>
         2026년 12월 23일 00:00~24:00 한국 시간, 약 10분 간격으로 새 소식을
         확인합니다. 이 페이지는 1분마다 새 데이터를 자동으로 불러옵니다.
+        <br />
+        제작: Muse
       </footer>
     </main>
   );
