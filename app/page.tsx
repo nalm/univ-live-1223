@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 
-type SourceType = "news" | "x" | "youtube" | "community" | "campus" | "sns";
+type SourceType = "news" | "x" | "youtube" | "community" | "sns";
 
 type Item = {
   id: string;
@@ -36,7 +36,6 @@ const SOURCE_LABEL: Record<string, string> = {
   x: "X",
   youtube: "유튜브",
   community: "커뮤니티",
-  campus: "대학 커뮤니티",
   sns: "인스타·스레드",
 };
 
@@ -45,7 +44,6 @@ const SOURCE_STYLE: Record<string, { color: string; bg: string }> = {
   x: { color: "#111111", bg: "#ececec" },
   youtube: { color: "#c81e1e", bg: "#fdecec" },
   community: { color: "#7c3aed", bg: "#f1eafd" },
-  campus: { color: "#0f766e", bg: "#e0f2f0" },
   sns: { color: "#db2777", bg: "#fde7f1" },
 };
 

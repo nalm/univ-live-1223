@@ -21,7 +21,7 @@
 
 1. 새 항목을 patch JSON으로 만든다.
    `{ "checked_at": "ISO KST", "current_status": "...", "items": [...] }`
-   항목 필드: id, time, source_type(news|x|youtube|community|campus|sns),
+   항목 필드: id, time, source_type(news|x|youtube|community|sns),
    source_name, title, summary, url, perspective(규탄|반대|공방|중립), verified.
 2. `node scripts/merge-feed.mjs <patch.json>` — 중복 제거·정렬·동기화.
 3. 변경된 `data/feed.json`, `public/data.json`을 커밋해 푸시한다.
