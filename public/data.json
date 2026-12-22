@@ -2,9 +2,9 @@
   "title": "12·23 대학생 시국선언·행진 라이브",
   "subtitle": "조희대 대법원장 탄핵소추 규탄 대학생 총궐기와 반대·공방까지, 공개 출처를 오늘은 1시간, 내일은 15분 간격으로 모아 정리합니다.",
   "status": "live",
-  "updated_at": "2026-12-22T21:08:00+09:00",
-  "last_checked_at": "2026-12-22T21:08:00+09:00",
-  "current_status": "서울대 전체학생총회가 개회했습니다. 총학생회 안내로 20:30 기준 출석 1,892명(정족수 1,631명)을 넘겼고, 기획단 집계로는 20:13께 1,642명으로 정족수를 충족했습니다. 안건 표결 결과는 아직 확정되지 않았습니다. 이화여대는 20:00 기준 612명(개의 요건 1,485명)에 그쳤고, 서강대·경희대 총회의 개의·표결 결과는 21:08 현재 확인되지 않았습니다. 단국대는 재석 670명이라는 개인 게시물만 있어 공식 확인 전입니다. 부경대가 12월 28일 임시 학생총회를 소집했다는 전언도 공식 확인 전입니다. 내일 오전 공동 시국선언문 발표, 13:30 청량리 출발, 17:00 신촌 집결이 예정돼 있습니다.",
+  "updated_at": "2026-12-22T22:04:00+09:00",
+  "last_checked_at": "2026-12-22T22:04:00+09:00",
+  "current_status": "서강대 전체학생총회가 21:22 개의 정족수 902명을 충족해 10년 만에 개의했습니다(뉴스1). 서울대는 21:30 기준 출석 2,165명으로 총회가 진행 중이나 안건 표결 결과는 아직 확정되지 않았습니다. 이화여대는 21:30 기준 823명으로 개의 요건 1,485명에 못 미쳤고, 경희대·단국대도 21:42 현재 정족수 미달로 개의가 늦어지고 있습니다. 내일 오전 공동 시국선언문 발표, 13:30 청량리 출발, 17:00 신촌 집결이 예정돼 있습니다.",
   "schedule": [
     {
       "time": "2026-12-22T18:00:00+09:00",
@@ -68,22 +68,22 @@
   ],
   "source_coverage": [
     {
-      "note": "뉴스 검색 쿼리 10개 이상. 서울대 개회 기사 2건 수집. 서강·이화·경희·단국 개의·표결 확정 기사 없음.",
+      "note": "뉴스 검색 쿼리 12개. 서강대 개의(뉴스1), 단국·이화·경희 정족수 미달 지연(YTN 21:42) 수집. 표결 결과 확정 기사 없음.",
       "source": "언론",
       "status": "확인"
     },
     {
-      "note": "muse-xkit 쿼리 19개, 일부 채널 실패. 단국대 재석 670명 개인 게시물 1건(미확인).",
+      "note": "muse-xkit 쿼리 6개 중 3개 채널 실패(Nitter 429·FxEmbed 503), 성공 3개는 21:08 이후 새 게시물 없음.",
       "source": "X",
       "status": "확인"
     },
     {
-      "note": "검색 쿼리 12개. 업로드 시각을 확정할 수 있는 20:03 이후 새 영상 없음.",
+      "note": "검색 쿼리 4개. 업로드 시각을 확정할 수 있는 21:08 이후 새 영상 없음.",
       "source": "유튜브",
       "status": "확인"
     },
     {
-      "note": "클리앙·딴지일보·루리웹·보배드림·MLB파크·오늘의유머·SLR클럽·82쿡 site 검색. 클리앙 8건 수집, 나머지 7곳 새 글 확정 불가. 디시·FM코리아 제외.",
+      "note": "클리앙·딴지일보·루리웹·보배드림·MLB파크·오늘의유머·SLR클럽·82쿡 site 검색. 클리앙 3건 수집, 나머지 7곳 새 글 확정 불가. 디시·FM코리아 제외.",
       "source": "인터넷 커뮤니티",
       "status": "확인"
     },
@@ -93,17 +93,215 @@
       "status": "확인 불가"
     },
     {
-      "note": "총학생회 계정 10곳과 스레드 검색 7개 쿼리 확인. 서울대 개회·이화여대 출석 공식 안내 수집.",
+      "note": "총학생회 계정 10곳과 스레드 검색 7개 쿼리 확인. 이화여대 출석 730명(21:00)·823명(21:30), 서울대 2,165명(21:30) 공식 안내 수집.",
       "source": "인스타그램·스레드",
       "status": "확인"
     },
     {
-      "note": "21:00 회차: 언론 쿼리 10개 이상·유튜브 12개·커뮤니티 8곳·X 19개(일부 실패)·인스타 총학 10곳·스레드 7개. 새 소식 20건. 서울대 개회 확정, 표결 결과와 서강·경희·단국 결과는 확인 불가.",
+      "note": "22:00 회차: 언론 쿼리 12개·유튜브 4개·커뮤니티 8곳·X 6개(3개 실패)·인스타 총학 10곳·스레드 7개. 새 소식 18건. 서강대 개의 확정, 서울대 표결 결과와 이화·경희·단국 개의 여부는 확인 불가.",
       "source": "최근 회차",
       "status": "확인"
     }
   ],
   "items": [
+    {
+      "id": "20261222-2200-threads-korea-crit",
+      "perspective": "반대",
+      "source_name": "스레드",
+      "source_type": "sns",
+      "summary": "밤새 토론하고 표결까지 한 고려대 학생총회를 두고 그 방식으로는 나라를 바꿀 수 없다는 취지의 비판 영상 게시물입니다.",
+      "time": "2026-12-22T22:00:31+09:00",
+      "title": "고려대 밤샘 토론·표결 방식으로는 바꿀 수 없다는 비판 게시",
+      "url": "https://www.threads.com/@korea_punch_100/post/DhQHF1ljbq5",
+      "verified": false
+    },
+    {
+      "id": "20261222-2200-threads-comments",
+      "perspective": "공방",
+      "source_name": "스레드",
+      "source_type": "sns",
+      "summary": "실시간 댓글 69,964개를 분석했다는 게시물로, 학생총회 가결을 다룬 방송 대목에서 비판 64%, 응원 13%였다고 주장합니다. 분석 방법·원자료 미확인입니다.",
+      "time": "2026-12-22T21:59:39+09:00",
+      "title": "시사 방송 댓글 분석: 학생총회 대목 비판 64%·응원 13% 주장",
+      "url": "https://www.threads.com/@eomeo_net/post/DhQG-Yrj9da",
+      "verified": false
+    },
+    {
+      "id": "20261222-2200-threads-sogang-2150",
+      "perspective": "규탄",
+      "source_name": "스레드",
+      "source_type": "sns",
+      "summary": "21:50 서강대 학생총회가 성사돼 정족수 902명을 달성했다는 게시물입니다. 뉴스1은 21:22 정족수 충족으로 전해 성사 시각 표기에 차이가 있습니다.",
+      "time": "2026-12-22T21:58:55+09:00",
+      "title": "서강대 학생총회 21:50 성사, 정족수 902명 달성 보도 게시",
+      "url": "https://www.threads.com/@knn.news/post/DhQG6GiHX5O",
+      "verified": false
+    },
+    {
+      "id": "20261222-2200-news-news1-sogang",
+      "perspective": "규탄",
+      "source_name": "뉴스1",
+      "source_type": "news",
+      "summary": "서강대 전체학생총회가 21:22 개의 정족수 902명을 충족해 소집 3시간여 만에 개의했습니다. 학생 600명 연서명으로 총회가 성사됐고, 조희대 대법원장 탄핵소추 규탄 결의안 등을 논의합니다. 표결 결과는 아직 확정되지 않았습니다.",
+      "time": "2026-12-22T21:53:00+09:00",
+      "title": "서강대 10년 만에 학생총회 개의…'조희대 탄핵 규탄' 논의 시작",
+      "url": "http://www.news1.kr/society/incident-accident/6395745",
+      "verified": true
+    },
+    {
+      "id": "20261222-2200-threads-ewha-sign",
+      "perspective": "공방",
+      "source_name": "스레드",
+      "source_type": "sns",
+      "summary": "이화여대 총회 소집 서명이 200명을 넘었다는 전언과 공론장 참석 20명 수치를 대비해 참여 규모 차이를 지적하는 게시물입니다. 수치 원출처 미확인입니다.",
+      "time": "2026-12-22T21:52:56+09:00",
+      "title": "이화여대 총회 소집 서명 200명 초과와 공론장 참석 20명 대비 지적",
+      "url": "https://www.threads.com/@pink_pink827/post/DhQGNW2mS3n",
+      "verified": false
+    },
+    {
+      "id": "20261222-2200-threads-represent",
+      "perspective": "반대",
+      "source_name": "스레드",
+      "source_type": "sns",
+      "summary": "학생총회 현장 찬성률을 대학생 일반 여론으로 확대 해석할 수 없고 형식적 대표성과 실질적 대표성을 구분해야 한다는 주장입니다.",
+      "time": "2026-12-22T21:51:27+09:00",
+      "title": "학생총회 찬성률의 대표성 한계 지적",
+      "url": "https://www.threads.com/@socplstein_kant/post/DhQGDd_n3pW",
+      "verified": false
+    },
+    {
+      "id": "20261222-2200-threads-relay",
+      "perspective": "반대",
+      "source_name": "스레드",
+      "source_type": "sns",
+      "summary": "대학 총회 릴레이를 응원하며 계엄 이후 활동한 자유대학과 연세대 총회 당시 만난 학생을 회고하는 게시물입니다.",
+      "time": "2026-12-22T21:47:56+09:00",
+      "title": "전국 대학 총회 릴레이 응원과 자유대학 회고 게시",
+      "url": "https://www.threads.com/@lydiacorp63/post/DhQFppckjYO",
+      "verified": false
+    },
+    {
+      "id": "20261222-2200-news-ytn-2142",
+      "perspective": "규탄",
+      "source_name": "YTN",
+      "source_type": "news",
+      "summary": "서울대는 2,100명 넘는 인원이 모인 가운데 규탄 결의안 발제와 질의응답이 이어지고 있다고 전했습니다. 단국대는 개의 정족수 2,500여 명에 미치지 못하고, 이화여대와 경희대도 정족수를 채우지 못해 개의가 늦어지고 있다고 했습니다.",
+      "time": "2026-12-22T21:42:00+09:00",
+      "title": "서울대 학생총회 개의...대학가 '탄핵 규탄' 확산",
+      "url": "https://www.ytn.co.kr/_ln/0103_202612222142535242",
+      "verified": true
+    },
+    {
+      "id": "20261222-2200-threads-sogang-quorum",
+      "perspective": "규탄",
+      "source_name": "스레드",
+      "source_type": "sns",
+      "summary": "서강대 전체학생총회 정족수가 충족됐다는 현장 사진 게시물입니다. 공식 확인 전입니다.",
+      "time": "2026-12-22T21:37:44+09:00",
+      "title": "서강대 전학총회 정족수 충족 속보 게시",
+      "url": "https://www.threads.com/@saltykitcat/post/DhQEfBJEkmy",
+      "verified": false
+    },
+    {
+      "id": "20261222-2200-insta-snu-2130",
+      "perspective": "규탄",
+      "source_name": "인스타그램 @we__snu__2027",
+      "source_type": "sns",
+      "summary": "서울대 총학생회 안내로 21:30 기준 출석 2,165명, 개회 정족수 1,631명을 충족해 아크로폴리스에서 총회가 진행 중입니다.",
+      "time": "2026-12-22T21:36:07+09:00",
+      "title": "서울대 전체학생총회 21:30 기준 출석 2,165명, 개회 정족수 충족해 진행 중",
+      "url": "https://www.instagram.com/p/DhQESgCSb6O/",
+      "verified": true
+    },
+    {
+      "id": "20261222-2200-insta-ewha-2130",
+      "perspective": "중립",
+      "source_name": "인스타그램 @ewha_studentcouncil58",
+      "source_type": "sns",
+      "summary": "이화여대 총학생회 안내로 21:30 기준 출석 823명으로 21:00의 730명에서 늘었으나 개의 요건 1,485명에는 미치지 못했습니다.",
+      "time": "2026-12-22T21:35:48+09:00",
+      "title": "이화여대 학생총회 21:30 기준 출석 823명, 개의 요건 1,485명 여전히 미달",
+      "url": "https://www.instagram.com/p/DhQENV4RXBf/",
+      "verified": true
+    },
+    {
+      "id": "20261222-2200-community-clien-news-top",
+      "perspective": "중립",
+      "source_name": "클리앙",
+      "source_type": "community",
+      "summary": "12월 22일 방송사 메인뉴스 제목 정리 글로, 서울대·서강대·이화여대 학생총회와 23일 대학 연합 시국대회·행진 관련 제목들이 다수 포함됐습니다.",
+      "time": "2026-12-22T21:33:38+09:00",
+      "title": "방송사 메인 뉴스 TOP 4 - 2026년 12월 22일(261222)",
+      "url": "https://m.clien.net/service/board/park/19313085",
+      "verified": false
+    },
+    {
+      "id": "20261222-2200-threads-snu-traffic",
+      "perspective": "규탄",
+      "source_name": "스레드",
+      "source_type": "sns",
+      "summary": "서울대 학생총회가 정족수 1,631명을 채워 열렸고, 23일 대학생 총궐기로 신촌 연세로가 오후 2시부터 통제된다는 게시물입니다.",
+      "time": "2026-12-22T21:31:49+09:00",
+      "title": "서울대 학생총회 정족수 채워 2년 만에 개최, 23일 신촌 연세로 통제 예고",
+      "url": "https://www.threads.com/@news.dll/post/DhQDvqLkudw",
+      "verified": false
+    },
+    {
+      "id": "20261222-2200-insta-uos",
+      "perspective": "중립",
+      "source_name": "인스타그램 @uos_dawn_62",
+      "source_type": "sns",
+      "summary": "서울시립대 총학생회 안내로 23일 10:00 대강당에서 임시 전체학생총회를 열며, 개회 정족수는 현장참석 333명 이상이고 현장참석과 사전 서면동의 합산 833명 이상입니다.",
+      "time": "2026-12-22T21:22:36+09:00",
+      "title": "서울시립대 12월 23일 임시 전체학생총회 사전 신청 현황 안내",
+      "url": "https://www.instagram.com/p/DhQCu1UBW2E/",
+      "verified": true
+    },
+    {
+      "id": "20261222-2200-community-clien-ewha",
+      "perspective": "공방",
+      "source_name": "클리앙",
+      "source_type": "community",
+      "summary": "이화여대는 상징적인 곳이라 학생총회를 둘러싼 방해 공작이 강력하다는 취지의 글입니다.",
+      "time": "2026-12-22T21:16:54+09:00",
+      "title": "이화여대는 어려울 것 같네요",
+      "url": "https://m.clien.net/service/board/park/19313072",
+      "verified": false
+    },
+    {
+      "id": "20261222-2200-threads-96",
+      "perspective": "규탄",
+      "source_name": "스레드",
+      "source_type": "sns",
+      "summary": "언론 보도를 인용한 게시물로, 네 대학 학생총회에서 탄핵 규탄 결의가 96% 찬성으로 가결됐다고 전합니다. 원출처 직접 확인 전입니다.",
+      "time": "2026-12-22T21:12:59+09:00",
+      "title": "고대·연대·중대·부산대 학생총회 조희대 탄핵 규탄 결의 96% 찬성 가결 주장",
+      "url": "https://www.threads.com/@issuewhat_kr/post/DhQBm5gkoD5",
+      "verified": false
+    },
+    {
+      "id": "20261222-2200-community-clien-jeonnam",
+      "perspective": "공방",
+      "source_name": "클리앙",
+      "source_type": "community",
+      "summary": "전국 대학가 탄핵 규탄 움직임 속에서 전남대 학생총회 성사 여부에 관심이 쏠린다는 글입니다. 댓글에서는 성사 전망이 엇갈렸습니다.",
+      "time": "2026-12-22T21:09:51+09:00",
+      "title": "전국 대학가 탄핵 규탄, 전남대에 쏠리는 눈",
+      "url": "https://www.clien.net/service/board/park/19313069",
+      "verified": false
+    },
+    {
+      "id": "20261222-2200-insta-ewha-2100",
+      "perspective": "중립",
+      "source_name": "인스타그램 @ewha_studentcouncil58",
+      "source_type": "sns",
+      "summary": "이화여대 총학생회 안내로 21:00 기준 출석 730명, 개의 요건 1,485명에 못 미쳤습니다. 장소는 대강당입니다.",
+      "time": "2026-12-22T21:08:53+09:00",
+      "title": "이화여대 학생총회 21:00 기준 출석 730명, 개의 요건 1,485명 미달",
+      "url": "https://www.instagram.com/p/DhQBHbhRTtu/",
+      "verified": true
+    },
     {
       "id": "20261222-2100-threads-pknu",
       "perspective": "규탄",
