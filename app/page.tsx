@@ -79,6 +79,24 @@ function fmtClock(iso: string) {
   }).format(d);
 }
 
+
+function nextUpdateLabel(nowMs: number, status: string) {
+  if (status === "closed") return "종료 (하루 정리 완료)";
+  const evening = Date.parse("2026-12-22T22:00:00+09:00");
+  const dayStart = Date.parse("2026-12-23T00:00:00+09:00");
+  const dayEnd = Date.parse("2026-12-24T00:00:00+09:00");
+  const finalAt = Date.parse("2026-12-24T00:10:00+09:00");
+  if (nowMs < evening) return `${fmtClock(new Date(evening).toISOString())} 예정`;
+  if (nowMs < dayStart) return `${fmtClock(new Date(dayStart).toISOString())} 예정`;
+  if (nowMs < dayEnd) {
+    const step = 10 * 60 * 1000;
+    const next = Math.ceil((nowMs + 1) / step) * step;
+    return `${fmtClock(new Date(next).toISOString())} 예정 (약 10분 간격)`;
+  }
+  if (nowMs < finalAt) return `${fmtClock(new Date(finalAt).toISOString())} 하루 정리 예정`;
+  return "종료 예정";
+}
+
 export default function Page() {
   const [feed, setFeed] = useState<Feed | null>(null);
   const [error, setError] = useState("");
@@ -167,8 +185,9 @@ export default function Page() {
             {statusLabel}
           </span>
           <span className="updated">
-            마지막 갱신 {fmtClock(feed.updated_at)} · 마지막 확인{" "}
-            {fmtClock(feed.last_checked_at)} (한국 시간)
+            최종 업데이트 {fmtClock(feed.updated_at)} · 마지막 확인{" "}
+            {fmtClock(feed.last_checked_at)} · 다음 업데이트{" "}
+            {nextUpdateLabel(now, feed.status)} (한국 시간)
           </span>
         </div>
         <div className="titleRow">
@@ -179,9 +198,7 @@ export default function Page() {
             <p className="credit">
               이 페이지는 <strong>Muse</strong>가 만들었습니다. 공개 출처를
               약 10분 간격으로 모아 정리합니다.{" "}
-              <a href="https://muse.ai" target="_blank" rel="noreferrer">
-                Muse 알아보기
-              </a>
+              <a href="/about">Muse로 이 웹앱 만든 방법 알아보기</a>
             </p>
           </div>
         </div>
@@ -202,6 +219,64 @@ export default function Page() {
           ))}
         </section>
       ) : null}
+
+      <div className="refPanels" aria-label="참고 정보">
+      <details className="panel">
+        <summary>현재 상황 펼쳐보기</summary>
+        <p className="panelBody">{feed.current_status}</p>
+      </details>
+
+      <details className="panel">
+        <summary>일정 펼쳐보기</summary>
+      <section className="schedule plain" aria-label="집회 일정">
+                <ol>
+          {feed.schedule.map((event) => {
+            const passed = new Date(event.time).getTime() <= now;
+            const isNext = nextEvent?.time === event.time && nextEvent?.label === event.label;
+            return (
+              <li key={`${event.time}-${event.label}`} className={passed ? "passed" : isNext ? "next" : ""}>
+                <time>{fmtClock(event.time)}</time>
+                <div>
+                  <strong>{event.label}</strong>
+                  {event.detail ? <span>{event.detail}</span> : null}
+                </div>
+                {isNext ? <em>다음</em> : passed ? <em>지남</em> : null}
+              </li>
+            );
+          })}
+        </ol>
+        {feed.schedule_notes?.length ? (
+          <ul className="notes">
+            {feed.schedule_notes.map((note) => (
+              <li key={note}>{note}</li>
+            ))}
+          </ul>
+        ) : null}
+      </section>
+
+      </details>
+
+      <details className="panel">
+        <summary>보도·수집 현황 펼쳐보기</summary>
+      {feed.source_coverage?.length ? (
+        <section className="coverage plain" aria-label="수집 범위">
+                    <ul>
+            {feed.source_coverage.map((row) => (
+              <li key={row.source}>
+                <strong>{row.source}</strong> — {row.status}. {row.note}
+              </li>
+            ))}
+          </ul>
+          <p>
+            공개 출처만 모아 링크와 요지로 정리합니다. 커뮤니티 글은 작성자를
+            표시하지 않으며, 확인되지 않은 내용은 미확인으로 표시합니다. 참가
+            인원 등 수치는 출처의 추산 주체를 함께 적는 것을 원칙으로 합니다.
+          </p>
+        </section>
+      ) : null}
+      </details>
+
+      </div>
 
       <section aria-label="새 소식">
         <div className="feedHead">
@@ -269,66 +344,11 @@ export default function Page() {
       </section>
 
 
-      <details className="panel">
-        <summary>현재 상황 펼쳐보기</summary>
-        <p className="panelBody">{feed.current_status}</p>
-      </details>
-
-      <details className="panel">
-        <summary>일정 펼쳐보기</summary>
-      <section className="schedule plain" aria-label="집회 일정">
-                <ol>
-          {feed.schedule.map((event) => {
-            const passed = new Date(event.time).getTime() <= now;
-            const isNext = nextEvent?.time === event.time && nextEvent?.label === event.label;
-            return (
-              <li key={`${event.time}-${event.label}`} className={passed ? "passed" : isNext ? "next" : ""}>
-                <time>{fmtClock(event.time)}</time>
-                <div>
-                  <strong>{event.label}</strong>
-                  {event.detail ? <span>{event.detail}</span> : null}
-                </div>
-                {isNext ? <em>다음</em> : passed ? <em>지남</em> : null}
-              </li>
-            );
-          })}
-        </ol>
-        {feed.schedule_notes?.length ? (
-          <ul className="notes">
-            {feed.schedule_notes.map((note) => (
-              <li key={note}>{note}</li>
-            ))}
-          </ul>
-        ) : null}
-      </section>
-
-      </details>
-
-      <details className="panel">
-        <summary>보도·수집 현황 펼쳐보기</summary>
-      {feed.source_coverage?.length ? (
-        <section className="coverage plain" aria-label="수집 범위">
-                    <ul>
-            {feed.source_coverage.map((row) => (
-              <li key={row.source}>
-                <strong>{row.source}</strong> — {row.status}. {row.note}
-              </li>
-            ))}
-          </ul>
-          <p>
-            공개 출처만 모아 링크와 요지로 정리합니다. 커뮤니티 글은 작성자를
-            표시하지 않으며, 확인되지 않은 내용은 미확인으로 표시합니다. 참가
-            인원 등 수치는 출처의 추산 주체를 함께 적는 것을 원칙으로 합니다.
-          </p>
-        </section>
-      ) : null}
-      </details>
-
       <footer>
         2026년 12월 23일 00:00~24:00 한국 시간, 약 10분 간격으로 새 소식을
         확인합니다. 이 페이지는 1분마다 새 데이터를 자동으로 불러옵니다.
         <br />
-        제작: Muse — 공개 출처를 모아 정리하는 AI 에이전트
+        제작: Muse — 공개 출처를 모아 정리하는 AI 에이전트 · <a href="/about">만든 방법</a>
       </footer>
     </main>
   );
