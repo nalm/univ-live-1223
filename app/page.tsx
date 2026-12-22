@@ -136,6 +136,11 @@ export default function Page() {
         }
       }
       if (best) {
+        // 형식이 어긋난 데이터가 와도 화면이 죽지 않게 정리
+        if (!Array.isArray(best.items)) best.items = [];
+        if (!Array.isArray(best.schedule)) best.schedule = [];
+        if (!Array.isArray(best.schedule_notes)) best.schedule_notes = [];
+        if (!Array.isArray(best.source_coverage)) best.source_coverage = [];
         if (alive) {
           setFeed(best);
           setError("");
@@ -274,7 +279,7 @@ export default function Page() {
 
       <details className="panel">
         <summary>보도·수집 현황 펼쳐보기</summary>
-      {feed.source_coverage?.length ? (
+      {Array.isArray(feed.source_coverage) && feed.source_coverage.length ? (
         <section className="coverage plain" aria-label="수집 범위">
                     <ul>
             {feed.source_coverage.map((row) => (

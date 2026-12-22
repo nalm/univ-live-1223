@@ -36,9 +36,20 @@ if (added > 0 || patch.current_status || patch.final_summary) {
 }
 if (patch.current_status) feed.current_status = patch.current_status;
 if (patch.status) feed.status = patch.status;
-if (patch.source_coverage) feed.source_coverage = patch.source_coverage;
-if (patch.schedule_notes) feed.schedule_notes = patch.schedule_notes;
-if (patch.schedule) feed.schedule = patch.schedule;
+if (patch.source_coverage) {
+  if (Array.isArray(patch.source_coverage)) {
+    feed.source_coverage = patch.source_coverage;
+  } else if (typeof patch.source_coverage === "string") {
+    // 문자열로 오면 기존 목록에 한 줄로 덧붙인다 (페이지 오류 방지)
+    const prev = Array.isArray(feed.source_coverage) ? feed.source_coverage : [];
+    feed.source_coverage = [
+      ...prev.filter((r) => r.source !== "최근 회차"),
+      { source: "최근 회차", status: "확인", note: patch.source_coverage },
+    ];
+  }
+}
+if (Array.isArray(patch.schedule_notes)) feed.schedule_notes = patch.schedule_notes;
+if (Array.isArray(patch.schedule)) feed.schedule = patch.schedule;
 if (patch.final_summary) feed.final_summary = patch.final_summary;
 
 const out = JSON.stringify(feed, null, 2) + "\n";
