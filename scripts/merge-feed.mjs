@@ -16,11 +16,18 @@ if (!patchPath) {
 const feed = JSON.parse(readFileSync(join(root, "data/feed.json"), "utf8"));
 const patch = JSON.parse(readFileSync(patchPath, "utf8"));
 
+// 출처 탭은 news|x|youtube|community|sns 다섯 가지뿐이라 instagram·threads는 sns로 정규화한다
+const normalizeSource = (i) => {
+  if (i.source_type === "instagram" || i.source_type === "threads") i.source_type = "sns";
+};
+feed.items.forEach(normalizeSource);
+
 const seenIds = new Set(feed.items.map((i) => i.id));
 const seenUrls = new Set(feed.items.map((i) => i.url));
 let added = 0;
 for (const item of patch.items ?? []) {
   if (!item.id || !item.url || !item.title) continue;
+  normalizeSource(item);
   if (seenIds.has(item.id) || seenUrls.has(item.url)) continue;
   feed.items.push(item);
   seenIds.add(item.id);
