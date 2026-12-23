@@ -2,9 +2,9 @@
   "title": "12·23 대학생 시국선언·행진 라이브",
   "subtitle": "조희대 대법원장 탄핵소추 규탄 대학생 총궐기와 반대·공방까지, 공개 출처를 오늘은 1시간, 내일은 15분 간격으로 모아 정리합니다.",
   "status": "live",
-  "updated_at": "2026-12-23T14:31:00+09:00",
-  "last_checked_at": "2026-12-23T14:31:00+09:00",
-  "current_status": "서울시립대 학생총회가 낮 12시26분께 조희대 대법원장 탄핵소추 규탄안을 가결해 규탄 결의를 채택한 대학은 10곳입니다(표결 참여 1,964명 중 찬성 1,907명·97.1%). 14:30까지 오후 총회(성균관대·한양대·한국외대·전남대·건국대 등)의 개회·가결을 확정하는 새 언론 보도는 확인되지 않았습니다. 앞선 스레드 성원 집계(14:01 기준, 언론 확정 보도 아님)에서는 서울과학기술대만 정족수 445명을 충족해 개회했고 한국외대 720명/893명, 성균관대 398명/1,842명, 한양대 273명/1,578명, 전남대 265명/1,523명으로 정족수에 못 미쳤습니다. 경희대·서울시립대·한국외대 행진의 13:30 청량리 출발도 언론 확정 보도는 아직 없습니다. 신촌 연세로는 14:00부터 21:00까지 신촌교차로~연세대 삼거리 구간 차량 통제가 진행 중입니다. 위키트리(14:21)는 서울경찰청이 집회·행진 대비 500여 명 규모 경찰기동대 9개 부대와 교통·대화경찰을 배치할 방침이라고 전했습니다. 대구권에서는 경북대 12월 28일 학생총회, 계명대 총회 소집 연서명, 포스텍 23일 총회 예정이 전해졌습니다(영남일보 스레드, 미확인). 공동행동은 총궐기 참여 24개교·공동 시국선언문 연명 32개교, 선언문은 오후 7시 출정식에서 낭독·공표하기로 했고 주최 측은 약 5,000명 참석을 예상합니다. 17:00 신촌 집결, 19:00 출정식, 20:00 서강대교를 건너 국회 행진, 21:30 여의도 본집회 일정입니다.",
+  "updated_at": "2026-12-23T14:47:00+09:00",
+  "last_checked_at": "2026-12-23T14:47:00+09:00",
+  "current_status": "서울시립대 학생총회가 낮 12시26분께 조희대 대법원장 탄핵소추 규탄안을 가결해 규탄 결의를 채택한 대학은 10곳입니다(표결 참여 1,964명 중 찬성 1,907명·97.1%, 이투데이 기준). 서울과학기술대는 13:47께 개회 정족수 445명을 충족해 13:50께 공식 개회했고(뉴시스), 스레드 집계(14:32 기준, 언론 확정 보도 아님)에서는 599명으로 표결 진행 중입니다. 같은 집계에서 한국외대 720명/898명, 성균관대 399명/1,842명(뉴시스 14:08 기준 402명), 한양대 273명/1,578명, 전남대 266명/1,523명, 건국대 248명/1,627명으로 정족수에 못 미쳤습니다. 동대문구 3개 대학 연합행진은 계획이 바뀌었습니다. YTN(13:35)은 경희대가 한국외대·서울시립대 총회 진행 등을 고려해 행진에 참여하지 않기로 했고, 서울시립대·한국외대는 총회를 마치는 대로 각 대학 정문에서 출발해 훈련원공원·서소문역사공원을 거쳐 신촌으로 향할 예정이라고 전했습니다. 아이뉴스24(14:40)도 학생총회 지연 여파로 연합행진 계획이 변경됐다고 보도했습니다. 실제 출발을 확정하는 보도는 14:47까지 확인되지 않았습니다. 신촌 연세로는 14:00부터 21:00까지 신촌교차로~연세대 삼거리 구간 차량 통제가 진행 중이며, 서울경찰청은 경찰기동대 9개 부대 500여 명과 교통·대화경찰을 배치할 방침입니다. 공동행동은 총궐기 참여 24개교·공동 시국선언문 연명 32개교, 선언문은 오후 7시 출정식에서 낭독·공표하기로 했고 주최 측은 약 5,000명 참석을 예상합니다. 17:00 신촌 집결, 19:00 출정식, 20:00 서강대교를 건너 국회 행진, 21:30 여의도 본집회 일정입니다.",
   "schedule": [
     {
       "time": "2026-12-22T18:00:00+09:00",
@@ -68,37 +68,147 @@
   ],
   "source_coverage": [
     {
-      "note": "뉴스 검색 쿼리 12개와 Google News RSS를 확인했습니다. 14:21 위키트리(경찰 배치·김민석 발언)를 실었고, 오후 총회 가결이나 청량리 행진 출발을 확정하는 새 보도는 확인되지 않았습니다. 안철수 국회 개방 발언 기사는 오전 발언의 반복이라 제외했습니다.",
       "source": "언론",
-      "status": "확인"
+      "status": "확인",
+      "note": "뉴스 검색 쿼리 12개와 Google News RSS 쿼리 8개를 확인했습니다. 뉴시스 14:32(서울과기대 개회·성균관대 402명), 아이뉴스24 14:40(연합행진 계획 변경), YTN 13:35(경희대 행진 불참·시립대/외대 정문 출발) 등을 실었습니다. 오후 총회 추가 가결이나 행진 실제 출발을 확정하는 보도는 확인되지 않았습니다."
     },
     {
-      "note": "muse-xkit 검색 쿼리 7개를 확인했습니다. 14:18 이후 게시물은 없었고, 일부 검색 채널 차단·제한으로 실시간 누락 가능성이 있습니다.",
       "source": "X",
-      "status": "확인"
+      "status": "확인",
+      "note": "muse-xkit 검색 쿼리 6개를 확인했습니다. 14:31 이후 게시물은 없었고, 일부 검색 채널 차단·제한(429 등)으로 실시간 누락 가능성이 있습니다."
     },
     {
-      "note": "영상·라이브 검색 쿼리 3개를 확인했습니다. 14:18 이후 새로 시작된 라이브·영상은 확인되지 않았습니다.",
       "source": "유튜브",
-      "status": "확인"
+      "status": "확인",
+      "note": "영상·라이브 검색 쿼리 3개를 확인했습니다. 14:31 이후 새로 시작된 라이브·영상은 확인되지 않았습니다. 전남대 라이브 제목의 현재 인원은 364명으로 표기돼 있으나 시작 시각이 앞선 중계입니다."
     },
     {
-      "note": "클리앙·딴지일보·루리웹·보배드림·MLB파크·오늘의유머·SLR클럽·82쿡을 site: 검색으로 확인했습니다. 14:18 이후 새 글은 확인되지 않았습니다. 디시·FM코리아·에브리타임은 제외했습니다.",
       "source": "인터넷 커뮤니티",
-      "status": "확인"
+      "status": "확인",
+      "note": "클리앙·딴지일보·루리웹·보배드림·MLB파크·오늘의유머·82쿡을 site: 검색으로 확인했습니다. 14:31 이후 새 글은 확인되지 않았습니다. 디시·FM코리아·에브리타임은 제외했습니다."
     },
     {
-      "note": "스레드 최근순 검색 6개 쿼리에서 7건을 실었습니다(공방·대구권 움직임 등, verified:false). 총학생회 인스타그램 고정 10개 계정은 23일 새 게시물이 없었습니다.",
       "source": "인스타그램·스레드",
-      "status": "확인"
+      "status": "확인",
+      "note": "스레드 최근순 검색 8개 쿼리에서 5건을 실었습니다(14:32 성원 집계, 전남대 방식 등, verified:false)."
     },
     {
-      "note": "14:30 회차: 새 소식 8건 반영. 주요 변곡점(총회 가결 확정, 행진 출발 확정 등)은 아직 없습니다.",
       "source": "최근 회차",
-      "status": "확인"
+      "status": "확인",
+      "note": "14:45 회차: 새 소식 11건 반영. 연합행진 계획 변경(경희대 불참)이 주요 변곡점입니다."
     }
   ],
   "items": [
+    {
+      "id": "20261223-1445-threads-jeonnam-method",
+      "time": "2026-12-23T14:46:00+09:00",
+      "source_type": "sns",
+      "source_name": "스레드 @dpmbrothers",
+      "title": "전남대는 규탄 결의안이 아닌 탄핵 찬반부터 묻는 방식",
+      "summary": "전남대 5·18광장 학생총회는 개회 정족수 1,523명에 13:40까지 186명이 입장했다는 KBC광주방송 보도를 인용하며, 다른 대학과 달리 찬성이냐 반대냐부터 묻는 방식이라고 전했습니다. 중앙운영위원회와 총학생회장의 입장이 엇갈린 점도 짚었습니다.",
+      "url": "https://www.threads.com/@dpmbrothers/post/DhR6KOyo4qs",
+      "perspective": "공방",
+      "verified": false
+    },
+    {
+      "id": "20261223-1445-threads-jeonnam-outsiders",
+      "time": "2026-12-23T14:45:25+09:00",
+      "source_type": "sns",
+      "source_name": "스레드 @lizixizi",
+      "title": "전남대 학생총회, 정치인·외부인 출입 통제 방침 전해져",
+      "summary": "서울시립대 규탄 결의안 가결(찬성률 약 97%)과 함께, 전남대는 정치인·외부인 출입을 통제하고 탄핵소추 찬반을 열어놓은 자유발언·토론으로 공식 입장을 결정할 예정이라고 전했습니다.",
+      "url": "https://www.threads.com/@lizixizi/post/DhR6F7xI4oK",
+      "perspective": "중립",
+      "verified": false
+    },
+    {
+      "id": "20261223-1445-threads-nonattendance",
+      "time": "2026-12-23T14:44:07+09:00",
+      "source_type": "sns",
+      "source_name": "스레드 @sallll_min",
+      "title": "학생총회 불참 목소리 등 다양한 의견이 있다는 글",
+      "summary": "학생총회에 가지 않았다는 목소리도 나오는 등 대학가에 다양한 의견이 있는 것 같다는 소감을 올렸습니다.",
+      "url": "https://www.threads.com/@sallll_min/post/DhR57xljww4",
+      "perspective": "공방",
+      "verified": false
+    },
+    {
+      "id": "20261223-1445-threads-11-universities",
+      "time": "2026-12-23T14:43:29+09:00",
+      "source_type": "sns",
+      "source_name": "스레드 @think.dr0p",
+      "title": "11개 대학 가결 주장과 전남대 방송 송출을 둘러싼 공방",
+      "summary": "11개 대학에서 학생총회 안건이 가결됐고 6개 대학이 방송을 송출 중이라며, 전남대만 방송 송출이 원활하지 않은 이유를 묻는 글을 올렸습니다. 11개 대학 가결은 언론 확정 보도(10곳)와 달라 미확인입니다.",
+      "url": "https://www.threads.com/@think.dr0p/post/DhR53zaEuDG",
+      "perspective": "공방",
+      "verified": false
+    },
+    {
+      "id": "20261223-1445-inews24-march-change",
+      "time": "2026-12-23T14:40:52+09:00",
+      "source_type": "news",
+      "source_name": "아이뉴스24",
+      "title": "동대문구 3개 대학 '연합행진' 계획 변경…'학생총회 지연' 여파",
+      "summary": "경희대·서울시립대·한국외대 연합행진 계획이 학생총회 지연 여파로 변경됐다고 보도했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ydWRHU2w2T29SRmkyc3lxSGRiZjFIcWxvdmQ2bTZibHhWeGcyZkZsdHlFbTNxYXJCdjM0R3pTd2V5eFY1Z1ExTXk3QQ?oc=5",
+      "perspective": "규탄",
+      "verified": true
+    },
+    {
+      "id": "20261223-1445-threads-status-1432",
+      "time": "2026-12-23T14:39:04+09:00",
+      "source_type": "sns",
+      "source_name": "스레드 @bullstory1",
+      "title": "14:32 기준 전국 대학 학생총회 실시간 참석 현황",
+      "summary": "14:32 기준 집계로 서울과기대 599명/445명, 한국외대 720명/898명, 성균관대 399명/1,842명, 한양대 273명/1,578명, 전남대 266명/1,523명, 건국대 248명/1,627명이라고 전했습니다. 서울시립대는 가결 후 폐회, 서울과기대는 정족수 충족 후 표결 진행 중이라고 덧붙였습니다. 언론 확정 보도는 아닙니다.",
+      "url": "https://www.threads.com/@bullstory1/post/DhR5XZpGHgB",
+      "perspective": "중립",
+      "verified": false
+    },
+    {
+      "id": "20261223-1445-thefact-sungkyunkwan",
+      "time": "2026-12-23T14:38:26+09:00",
+      "source_type": "news",
+      "source_name": "더팩트",
+      "title": "'틈새공부...발언 준비' 학생총회 기다리는 성균관대 학생들 [TF사진관]",
+      "summary": "성균관대 학생총회 개회를 기다리는 학생들의 현장 모습을 사진으로 전했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyS01iMF9TT256dGduUk50SGpmazNOb1ZJNXUtU1pzUVZGZ0JIMHhYMFJfUl8wcTY0cUh1S1ZLenpjcFA5MFhTdTJudGQyZ0gzS2JtWWQzZFdab1ZUaVHSAVhBVV95cUxQUF93a3A2OS1JY2lQTEFkYjlvZTVhV2l1MjhwOWlFeWJFRlNKbnZiZFRvYVZLbTduTTZWUG1xbXRDRmxSeUtPN2FiUWtVTWJPcFFVTWREc3ZS?oc=5",
+      "perspective": "중립",
+      "verified": true
+    },
+    {
+      "id": "20261223-1445-newsis-gwagidae",
+      "time": "2026-12-23T14:32:14+09:00",
+      "source_type": "news",
+      "source_name": "뉴시스",
+      "title": "서울과기대 '曺탄핵 규탄' 학생총회 개회…성균관대 402명 집결(종합)",
+      "summary": "서울과학기술대는 소집 47분 만인 13:47께 개회 정족수 445명을 충족해 13:50께 공식 개회를 선언했습니다. 성균관대는 14:08 기준 개회에 필요한 1,842명 중 402명이 참석해 인원을 계속 집계 중이며, 성사되면 1991년 이후 35년 만의 학생총회입니다.",
+      "url": "https://mobile.newsis.com/view/NISX20261223_0003921272",
+      "perspective": "규탄",
+      "verified": true
+    },
+    {
+      "id": "20261223-1445-newspim-citizens",
+      "time": "2026-12-23T14:32:00+09:00",
+      "source_type": "news",
+      "source_name": "뉴스핌",
+      "title": "\"젊은이들 힘내줘서 고맙다\"…대학생 총궐기 앞두고 시민들 응원",
+      "summary": "대학생 총궐기를 앞두고 시민들이 응원을 보내는 현장 분위기를 전한 뉴스핌 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4TVVZd0FMZkZWN3BMNG0zUVRXb2NfanJKUFlhalpEdV9OWHlOTk15MVB4YVY2bEZ3cXNIdEpLUWdYR2p4RTF2SlVtQUVtOHc2YTlvWjNScW1nM2RP?oc=5",
+      "perspective": "규탄",
+      "verified": true
+    },
+    {
+      "id": "20261223-1445-sbs-medical",
+      "time": "2026-12-23T14:31:00+09:00",
+      "source_type": "news",
+      "source_name": "SBS 뉴스",
+      "title": "[자막뉴스] '탄핵 규탄' 행진에 구급차 뒤따른다…의대생들이 나선 이유는?",
+      "summary": "탄핵 규탄 행진에 구급차가 뒤따르고 의대생들이 의료지원에 나서는 배경을 전한 SBS 자막뉴스입니다.",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZjN4dXJPd3Z0bUtMenR5ekVFOWJNZC1nS3RpbFVzUHBkRF90bFpSR25iQkJYNUNOQWtMN2xfOXJuQmY0VjBMRGpYZEtXLUNLRlJkbzNIcVZtcmtVbXVnN084N2Y5bmVDYVRmVWtsb0tMRUliRTloaURKZmFZR2phd2N5TlhXREc1eWpaSTJXZ9IBZkFVX3lxTFBvd2FZNzRleVBDc1JqQS1NNFRPZEU3ZVgzZnpKQ2NHUHFUNEhSWkhSeldJS0xkc2w3aFRRRVQ0MFlMbTBwa3Y1eVVlcy1NWWFlVUJyYll4eU1VcS1ucnEwSEx0SXg1QQ?oc=5",
+      "perspective": "중립",
+      "verified": true
+    },
     {
       "id": "20261223-1430-threads-daejeonyeon-claim",
       "perspective": "반대",
@@ -438,6 +548,17 @@
       "time": "2026-12-23T13:35:00+09:00",
       "title": "연합뉴스TV, 외대·시립대 청량리~신촌 도보 행진 라이브 중계 시작",
       "url": "https://www.youtube.com/watch?v=CPaYoRv_2AM",
+      "verified": true
+    },
+    {
+      "id": "20261223-1445-ytn-march-change",
+      "time": "2026-12-23T13:35:00+09:00",
+      "source_type": "news",
+      "source_name": "YTN",
+      "title": "서울시립대 '탄핵 규탄' 결의...총궐기 전 거리 행진",
+      "summary": "경희대는 한국외대·서울시립대 학생총회가 진행 중인 점 등을 고려해 연합 거리행진에 참여하지 않기로 결정했다고 YTN이 전했습니다. 서울시립대·한국외대는 총회를 마치는 대로 각 대학 정문에서 출발해 훈련원공원·서소문역사공원을 거쳐 신촌으로 향할 예정입니다. 당초 13:30 청량리역 광장 출발 계획에서 바뀐 내용입니다.",
+      "url": "https://m.ytn.co.kr/news_view.amp.php?param=0103_202612231335109653",
+      "perspective": "규탄",
       "verified": true
     },
     {
